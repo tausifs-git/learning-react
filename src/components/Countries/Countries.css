@@ -1,0 +1,19 @@
+.countries {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 15px;
+}
+
+.flags-container {
+    margin: 20px 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    & img {
+        width: 100px;
+        height: auto;
+        border: 1px solid purple;
+        border-radius: 5px;
+        box-shadow: 3px 3px 5px gray;
+    }
+}

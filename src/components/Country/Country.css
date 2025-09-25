@@ -1,0 +1,59 @@
+.country {
+    border: 1px solid purple;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px gray;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: center;
+    & .flag {
+        width: 100px;
+        height: auto;
+        border-radius: 2px;
+        & img {
+            width: 100%;
+            height: auto;
+            border-radius: 2px;
+        }
+    }
+    & .info {
+        text-align: center;
+        & h3, h4, p {
+            margin: 5px;
+        }
+
+        & .country-name {
+            font-size: 20px;
+            font-weight: bold;
+            color: rgb(191, 79, 247);
+        }
+
+        & .country-info {
+            font-size: 16px;
+            font-weight: semi-bold;
+            color: rgb(79, 79, 247);
+        }
+        & p .big-country {
+            font-size: 16px;
+            font-weight: bold;
+            color: orange;
+        }
+        & p .small-country {
+            font-size: 16px;
+            font-weight: bold;
+            color: skyblue;
+        }
+    }
+}
+
+.visited {
+    background-color: rgb(5, 100, 70);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
